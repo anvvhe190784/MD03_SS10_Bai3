@@ -1,0 +1,4 @@
+HTTP Method,URL Endpoint,Mục đích / Thao tác,Quan hệ (Cha -> Con)
+GET,/doctors/{doctorId}/appointments,Lấy tất cả lịch hẹn của bác sĩ có ID là doctorId,Bác sĩ (doctors) → Lịch hẹn (appointments)
+GET,/patients/{patientId}/prescriptions/{prescriptionId},Lấy thông tin chi tiết đơn thuốc prescriptionId của bệnh nhân patientId,Bệnh nhân (patients) → Đơn thuốc (prescriptions)
+POST,/patients/{patientId}/prescriptions,Thêm một đơn thuốc mới cho bệnh nhân patientId,Bệnh nhân (patients) → Đơn thuốc (prescriptions)
